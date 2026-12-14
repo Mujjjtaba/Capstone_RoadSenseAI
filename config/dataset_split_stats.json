@@ -1,0 +1,100 @@
+{
+  "roadsense_yolo": {
+    "dataset": "roadsense_yolo",
+    "splits": {
+      "train": {
+        "images": 24752,
+        "labels": 24752,
+        "mismatch_count": 0,
+        "empty_labels": 9418,
+        "objects": 36197,
+        "invalid_lines": 0,
+        "classes": {
+          "D00": 18538,
+          "D10": 7711,
+          "D20": 5751,
+          "D40": 4197
+        }
+      },
+      "val": {
+        "images": 3091,
+        "labels": 3091,
+        "mismatch_count": 0,
+        "empty_labels": 1155,
+        "objects": 4606,
+        "invalid_lines": 0,
+        "classes": {
+          "D00": 2390,
+          "D10": 953,
+          "D20": 724,
+          "D40": 539
+        }
+      },
+      "test": {
+        "images": 3100,
+        "labels": 3100,
+        "mismatch_count": 0,
+        "empty_labels": 1151,
+        "objects": 4782,
+        "invalid_lines": 0,
+        "classes": {
+          "D00": 2488,
+          "D10": 984,
+          "D20": 727,
+          "D40": 583
+        }
+      }
+    },
+    "total_images": 30943,
+    "total_objects": 45585
+  },
+  "roadsense_yolo_grouped": {
+    "dataset": "roadsense_yolo_grouped",
+    "splits": {
+      "train": {
+        "images": 24888,
+        "labels": 24888,
+        "mismatch_count": 0,
+        "empty_labels": 9444,
+        "objects": 36423,
+        "invalid_lines": 0,
+        "classes": {
+          "D00": 18668,
+          "D10": 7751,
+          "D20": 5787,
+          "D40": 4217
+        }
+      },
+      "val": {
+        "images": 3024,
+        "labels": 3024,
+        "mismatch_count": 0,
+        "empty_labels": 1146,
+        "objects": 4486,
+        "invalid_lines": 0,
+        "classes": {
+          "D00": 2319,
+          "D10": 934,
+          "D20": 707,
+          "D40": 526
+        }
+      },
+      "test": {
+        "images": 3031,
+        "labels": 3031,
+        "mismatch_count": 0,
+        "empty_labels": 1134,
+        "objects": 4676,
+        "invalid_lines": 0,
+        "classes": {
+          "D00": 2429,
+          "D10": 963,
+          "D20": 708,
+          "D40": 576
+        }
+      }
+    },
+    "total_images": 30943,
+    "total_objects": 45585
+  }
+}

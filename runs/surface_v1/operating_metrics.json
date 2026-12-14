@@ -1,0 +1,24 @@
+{
+  "calibration": {
+    "water_filled_pothole": {
+      "tp": 70,
+      "fp": 23,
+      "labeled": 298,
+      "precision": 0.753,
+      "recall": 0.235,
+      "negative_images_flagged": 0
+    }
+  },
+  "calibration_negative_images": 257,
+  "test_negative_images": 261,
+  "test": {
+    "water_filled_pothole": {
+      "tp": 93,
+      "fp": 19,
+      "labeled": 240,
+      "precision": 0.83,
+      "recall": 0.388,
+      "negative_images_flagged": 0
+    }
+  }
+}

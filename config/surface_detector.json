@@ -1,0 +1,7 @@
+{
+  "version": "surface-yolov8n-v1",
+  "sha256": "40468f6142e5adcfa25d32c398e2e70e5978cd72176f257bc34c6b95911a9438",
+  "thresholds": {
+    "water_filled_pothole": 0.4
+  }
+}

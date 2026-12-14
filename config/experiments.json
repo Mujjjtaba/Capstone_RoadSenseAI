@@ -1,0 +1,63 @@
+{
+  "common": {
+    "model": "models/pretrained/yolov8n.pt",
+    "imgsz": 640,
+    "epochs": 30,
+    "batch": 16,
+    "device": 0,
+    "workers": 2,
+    "amp": true,
+    "cache": false,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.00125,
+    "patience": 10,
+    "plots": true,
+    "save": true,
+    "val": true
+  },
+  "experiments": {
+    "random_split": {
+      "description": "Baseline YOLOv8n trained on country-stratified random split (80/10/10)",
+      "data": "config/datasets/random_split.yaml",
+      "output_dir": "runs/random_split"
+    },
+    "grouped_split": {
+      "description": "Similarity-group-aware YOLOv8n trained with connected components kept in same split",
+      "data": "config/datasets/grouped_split.yaml",
+      "output_dir": "runs/grouped_split"
+    },
+    "held_out_japan": {
+      "description": "Cross-geographical experiment: trained on five countries across six capture subsets, tested on Japan",
+      "data": "config/datasets/held_out_japan.yaml",
+      "output_dir": "runs/held_out_japan",
+      "epochs": 20
+    },
+    "grouped_pilot_v1": {
+      "description": "Fine-tune the grouped checkpoint on country-balanced training scenes with potholes, other damage, and background",
+      "data": "dataset/grouped_pilot_v1/data.yaml",
+      "model": "runs/grouped_split/weights/best.pt",
+      "epochs": 4,
+      "batch": 8,
+      "workers": 0,
+      "lr0": 0.0002,
+      "warmup_epochs": 0.5,
+      "mosaic": 0.0,
+      "close_mosaic": 0,
+      "amp": false,
+      "isolated_cache": true
+    },
+    "grouped_continuation_v1": {
+      "description": "Fine-tune the grouped checkpoint on all original grouped training images at a lower learning rate",
+      "data": "config/datasets/grouped_split.yaml",
+      "model": "runs/grouped_split/weights/best.pt",
+      "epochs": 3,
+      "lr0": 0.0001,
+      "warmup_epochs": 0.5,
+      "mosaic": 0.0,
+      "close_mosaic": 0,
+      "isolated_cache": true
+    }
+  }
+}

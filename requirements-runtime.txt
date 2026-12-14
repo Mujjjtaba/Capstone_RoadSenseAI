@@ -1,0 +1,12 @@
+# Runtime packages from the working Python 3.11 environment.
+# Keep the existing CUDA torch/torchvision installation; see docs/ENVIRONMENT_SETUP.md.
+# Install matching CUDA builds separately when recreating the GPU environment.
+fastapi==0.165.0
+uvicorn==0.55.0
+SQLAlchemy==2.1.9
+pydantic==2.14.4
+python-multipart==0.0.34
+ultralytics==8.4.220
+filelock==4.2.4
+httpx==0.29.0
+openai-clip==1.0.1

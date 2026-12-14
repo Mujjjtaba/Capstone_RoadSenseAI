@@ -78,6 +78,37 @@ class RoadDamageDetector:
             return torch.cuda.get_device_name(0)
         return "CPU"
 
+    def inspect_photo(self, image_bgr, conf_threshold=0.25, iou_threshold=0.45):
+        """Retry an empty photo at other scales, always honouring the inspection threshold."""
+        result, annotated = self.predict_image(image_bgr, conf_threshold, iou_threshold)
+        result["analysis_size"] = 640
+        if result["detections"]:
+            return result, annotated, [], None
+
+        elapsed = result["inference_time_ms"]
+        candidates, preview = [], None
+        floor = min(conf_threshold, 0.10)
+        for size in (320, 416):
+            alternate, overlay = self.predict_image(image_bgr, floor, iou_threshold, size)
+            elapsed += alternate["inference_time_ms"]
+            hits = alternate["detections"]
+            if not hits:
+                continue
+            if floor != conf_threshold and max(d["confidence"] for d in hits) >= conf_threshold:
+                # Apply the original cutoff to the raw model scores and to the saved overlay.
+                accepted, confirmed_overlay = self.predict_image(image_bgr, conf_threshold, iou_threshold, size)
+                elapsed += accepted["inference_time_ms"]
+            else:
+                accepted, confirmed_overlay = alternate, overlay
+            if accepted["detections"] and accepted["conf_threshold"] == conf_threshold:
+                accepted.update(analysis_size=size, inference_time_ms=round(elapsed, 2))
+                return accepted, confirmed_overlay, [], None
+            if max(d["confidence"] for d in hits) > max((d["confidence"] for d in candidates), default=0):
+                candidates, preview = hits, overlay
+                result["analysis_size"] = size
+        result["inference_time_ms"] = round(elapsed, 2)
+        return result, annotated, candidates, preview
+
     def predict_image(
         self,
         image_bgr: np.ndarray,

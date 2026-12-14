@@ -1,0 +1,8 @@
+{
+  "held_out_country": "Japan",
+  "train_images_other_countries": 20939,
+  "val_images_other_countries": 2534,
+  "test_images_held_out_country": 4926,
+  "zero_overlap_verified": true,
+  "yaml_path": "config/datasets/held_out_japan.yaml"
+}

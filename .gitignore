@@ -1,0 +1,50 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Trained model files
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+
+# Large datasets
+dataset/
+
+# Generated outputs
+runs/
+storage/
+dataset_audit/charts/
+dataset_audit/logs/
+dataset_audit/reports/
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local dependencies, builds, inspection data and tool settings
+node_modules/
+dist/
+*.tsbuildinfo
+.playwright-mcp/
+config/ultralytics*/
+tourism_dataset_audit/
+travellens-artifacts/

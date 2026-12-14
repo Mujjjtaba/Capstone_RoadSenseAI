@@ -80,12 +80,17 @@ class TestBackendIntegration(unittest.TestCase):
         created = self.client.post("/api/inspections", json={
             "original_filename": name, "annotated_filename": name, "model_version": "fixture",
             "conf_threshold": 0.25, "inference_time_ms": 0, "image_width": 100, "image_height": 100,
+            "review_candidates": [{"class_id": 2, "class_name": "D20", "description": "Alligator crack",
+                "confidence": .2, "area_ratio": .04, "bbox_xyxy": [10, 10, 30, 30]}],
         })
         self.assertEqual(created.status_code, 201, created.text)
         inspection_id = created.json()["id"]
         path = f"/api/inspections/{inspection_id}"
         self.addCleanup(self.client.delete, path)
         self.assertEqual(created.json()["priority_label"], "None Detected")
+        snapshot = self.client.get(path).json()["photo_assessment"]
+        self.assertEqual(snapshot["status"], "possible")
+        self.assertEqual(snapshot["repairs"][0]["condition"], "Interconnected cracking")
         review = {"reviewer": "Inspector", "reviewed": True,
                   "annotations": [{"class_id": 3, "bbox_xyxy": [10, 10, 25, 30]}]}
         def save(revision, **changes):
@@ -111,6 +116,9 @@ class TestBackendIntegration(unittest.TestCase):
             self.assertEqual(row["confirmed_priority_label"], label)
 
         save(0)
+        confirmed = self.client.get(path + "/review").json()
+        self.assertEqual([r["condition"] for r in confirmed["repair_options"]], ["Pothole"])
+        self.assertEqual(self.client.get(path).json()["photo_assessment"], snapshot)
         assert_decision("Medium", 1)
         save(1, verified_priority="Urgent review", priority_reason="Inspector verified")
         save(2, reviewed=False, verified_priority="", annotations=[])
@@ -136,6 +144,36 @@ class TestBackendIntegration(unittest.TestCase):
             files={"file": ("empty.jpg", b"", "image/jpeg")},
         )
         self.assertEqual(res_empty.status_code, 400)
+
+    def test_surface_only_upload_and_saved_report_share_the_same_evidence(self):
+        import cv2
+        import numpy as np
+        from unittest.mock import Mock
+
+        image = np.zeros((120,180,3), np.uint8)
+        ok, encoded = cv2.imencode(".png", image)
+        self.assertTrue(ok)
+        raw = dict(model_version="test", device="CPU", conf_threshold=.25, iou_threshold=.45,
+                   image_width=180, image_height=120, inference_time_ms=1, total_detections=0,
+                   detections=[], class_counts={}, analysis_size=640)
+        detector = Mock()
+        detector.inspect_photo.return_value = raw, image.copy(), [], None
+        surface = [{"kind":"water_filled_pothole","confidence":.68,"bbox_xyxy":[20,30,80,70]}]
+        with patch.object(backend_module, "resolve_detector", return_value=detector), \
+             patch.object(backend_module, "surface_findings", return_value=surface):
+            upload = self.client.post("/api/detect", files={"file":("road.png",encoded.tobytes(),"image/png")})
+        self.assertEqual(upload.status_code, 200, upload.text)
+        data = upload.json()
+        self.assertEqual(data["photo_assessment"]["source"], "surface")
+        self.assertEqual(data["prioritisation"]["priority_label"], "Pending field review")
+        created = self.client.post("/api/inspections", json=data)
+        self.assertEqual(created.status_code, 201, created.text)
+        path = f"/api/inspections/{created.json()['id']}"
+        self.addCleanup(self.client.delete, path)
+        self.assertEqual(self.client.get(path).json()["photo_assessment"], data["photo_assessment"])
+        changed = self.client.patch(path, json={"road_importance":"highway"}).json()
+        self.assertEqual(changed["priority_label"], "Pending field review")
+        self.assertEqual(changed["total_detections"], 0)
 
     def test_full_detect_save_retrieve_delete_flow(self):
         sample_img = next(
@@ -173,6 +211,7 @@ class TestBackendIntegration(unittest.TestCase):
                 "priority_label": det_data["prioritisation"]["priority_label"],
                 "priority_score": det_data["prioritisation"]["decision_support_score"],
                 "detections": det_data["detections"],
+                "review_candidates": det_data["review_candidates"],
             },
         )
         self.assertEqual(r_save.status_code, 201)
@@ -182,6 +221,7 @@ class TestBackendIntegration(unittest.TestCase):
         r_get = self.client.get(f"/api/inspections/{saved_id}")
         self.assertEqual(r_get.status_code, 200)
         self.assertEqual(r_get.json()["location_name"], "Integration Test Road")
+        self.assertEqual(r_get.json()["photo_assessment"], det_data["photo_assessment"])
 
         r_patch = self.client.patch(
             f"/api/inspections/{saved_id}",

@@ -1,0 +1,11 @@
+train: held_out_japan/train.txt
+val: held_out_japan/val.txt
+test: held_out_japan/test.txt
+
+nc: 4
+
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40

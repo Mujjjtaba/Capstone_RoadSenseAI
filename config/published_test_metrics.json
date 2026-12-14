@@ -1,0 +1,176 @@
+{
+  "random_split": {
+    "evaluated_utc": "2026-11-29T13:49:55.438748+00:00",
+    "weights": "runs/random_split/weights/best.pt",
+    "data_yaml": "config/datasets/random_split.yaml",
+    "split": "test",
+    "imgsz": 640,
+    "device": "0",
+    "cuda_available": true,
+    "model_size_mb": 6.205,
+    "overall": {
+      "precision": 0.542673,
+      "recall": 0.480125,
+      "f1": 0.509487,
+      "map50": 0.491212,
+      "map50_95": 0.251246
+    },
+    "per_class": {
+      "D00": {
+        "class_id": 0,
+        "precision": 0.557946,
+        "recall": 0.484727,
+        "f1": 0.518765,
+        "ap50": 0.496466,
+        "ap50_95": 0.272872
+      },
+      "D10": {
+        "class_id": 1,
+        "precision": 0.56474,
+        "recall": 0.534553,
+        "f1": 0.549232,
+        "ap50": 0.531184,
+        "ap50_95": 0.263835
+      },
+      "D20": {
+        "class_id": 2,
+        "precision": 0.564636,
+        "recall": 0.580468,
+        "f1": 0.572442,
+        "ap50": 0.601303,
+        "ap50_95": 0.325461
+      },
+      "D40": {
+        "class_id": 3,
+        "precision": 0.483371,
+        "recall": 0.320755,
+        "f1": 0.38562,
+        "ap50": 0.335895,
+        "ap50_95": 0.142815
+      }
+    },
+    "speed_ms_per_image": {
+      "preprocess": 0.918,
+      "inference": 3.095,
+      "loss": 0.001,
+      "postprocess": 0.974
+    },
+    "weights_sha256": "8daf7b9c00112c1a8258d426dedd7c7a7c3aca66e2ce2b04d1fe68631adeba51"
+  },
+  "grouped_split": {
+    "evaluated_utc": "2026-11-29T17:19:05.451574+00:00",
+    "weights": "runs/grouped_split/weights/best.pt",
+    "data_yaml": "config/datasets/grouped_split.yaml",
+    "split": "test",
+    "imgsz": 640,
+    "device": "0",
+    "cuda_available": true,
+    "model_size_mb": 6.205,
+    "overall": {
+      "precision": 0.551063,
+      "recall": 0.475094,
+      "f1": 0.510267,
+      "map50": 0.449608,
+      "map50_95": 0.222877
+    },
+    "per_class": {
+      "D00": {
+        "class_id": 0,
+        "precision": 0.570688,
+        "recall": 0.477563,
+        "f1": 0.519989,
+        "ap50": 0.467372,
+        "ap50_95": 0.245358
+      },
+      "D10": {
+        "class_id": 1,
+        "precision": 0.531506,
+        "recall": 0.509865,
+        "f1": 0.52046,
+        "ap50": 0.427731,
+        "ap50_95": 0.204633
+      },
+      "D20": {
+        "class_id": 2,
+        "precision": 0.585931,
+        "recall": 0.579615,
+        "f1": 0.582756,
+        "ap50": 0.590284,
+        "ap50_95": 0.310544
+      },
+      "D40": {
+        "class_id": 3,
+        "precision": 0.516129,
+        "recall": 0.333333,
+        "f1": 0.405063,
+        "ap50": 0.313046,
+        "ap50_95": 0.130972
+      }
+    },
+    "speed_ms_per_image": {
+      "preprocess": 1.759,
+      "inference": 3.327,
+      "loss": 0.001,
+      "postprocess": 1.717
+    },
+    "weights_sha256": "8b5877c959124e1e379eb93401b83f6bf9af92d8d2a253e3358a65bedadb464d"
+  },
+  "held_out_japan": {
+    "evaluated_utc": "2026-11-29T19:26:27.253363+00:00",
+    "weights": "runs/held_out_japan/weights/best.pt",
+    "data_yaml": "config/datasets/held_out_japan.yaml",
+    "split": "test",
+    "imgsz": 640,
+    "device": "0",
+    "cuda_available": true,
+    "model_size_mb": 6.204,
+    "overall": {
+      "precision": 0.374359,
+      "recall": 0.329697,
+      "f1": 0.350611,
+      "map50": 0.261232,
+      "map50_95": 0.114695
+    },
+    "per_class": {
+      "D00": {
+        "class_id": 0,
+        "precision": 0.244059,
+        "recall": 0.429829,
+        "f1": 0.311339,
+        "ap50": 0.211169,
+        "ap50_95": 0.0905
+      },
+      "D10": {
+        "class_id": 1,
+        "precision": 0.31569,
+        "recall": 0.250619,
+        "f1": 0.279416,
+        "ap50": 0.197394,
+        "ap50_95": 0.073957
+      },
+      "D20": {
+        "class_id": 2,
+        "precision": 0.473154,
+        "recall": 0.575522,
+        "f1": 0.519342,
+        "ap50": 0.528536,
+        "ap50_95": 0.250651
+      },
+      "D40": {
+        "class_id": 3,
+        "precision": 0.464534,
+        "recall": 0.062816,
+        "f1": 0.110667,
+        "ap50": 0.107827,
+        "ap50_95": 0.04367
+      }
+    },
+    "speed_ms_per_image": {
+      "preprocess": 1.318,
+      "inference": 3.408,
+      "loss": 0.001,
+      "postprocess": 1.483
+    },
+    "weights_sha256": "1ee444ff330ced2757ec78cfd00856b72ac18ceaf49501155602bb5dd29b8081"
+  }
+}
