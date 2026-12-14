@@ -1,4 +1,4 @@
-﻿# RoadSense AI
+# RoadSense AI
 
 RoadSense AI helps road inspectors decide which photographed roads need a closer look. The web application combines a four-class YOLOv8n road-damage detector, a whole-photo classifier using frozen CLIP features, and a second YOLOv8n detector for water-filled potholes. A visibly deteriorated street can receive an inspection flag even when the detectors return zero boxes.
 
@@ -30,6 +30,10 @@ npm run dev
 
 Open [Inspect](http://localhost:5173/inspect). The [health endpoint](http://127.0.0.1:8000/api/health) reports database and model availability. FastAPI serves the [interactive API reference](http://127.0.0.1:8000/docs).
 
+## Datasets and demo photo
+
+Try the [labeled road photo](data/rdd2022/examples/cracks.jpg) on the Inspect page. The [dataset guide](data/rdd2022/README.md) lists all five sources, contains the released split manifest and annotations for 30,943 RDD images, and explains how to restore either training partition from the publisher archive.
+
 ## Recorded results
 
 | Evaluation | Result |
@@ -53,6 +57,6 @@ Internet and RTK holdouts informed decision-rule development. Kent measures phot
 | config/, models/ and runs/ | Experiment definitions, fitted models and selected evaluation artifacts |
 | tests/ | API, inference, workflow and dataset regression tests |
 
-Run the frontend production build with `npm run build` from frontend. Run the full Python suite with `python -m unittest discover -s tests -v` from the repository root after preparing the research datasets. The photo inspection demo can run without the training images.
+Run the frontend production build with `npm run build` from frontend. Run the full Python suite with `python -m unittest discover -s tests -v` from the repository root to run the application tests. Restoring both RDD partitions also enables the filesystem integrity tests. The photo inspection demo can run without the training images.
 
 [Dataset preparation](docs/DATA_CLEANING_AND_AUDITING.md) · [Model evaluation](docs/MODEL_EVALUATION.md) · [Review and maintenance](docs/REVIEW_AND_MAINTENANCE.md) · [User guide](docs/USER_GUIDE.md)

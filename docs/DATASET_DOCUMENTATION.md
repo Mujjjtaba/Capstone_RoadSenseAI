@@ -2,8 +2,7 @@
 
 ## 1. Original Source Dataset (RDD2022)
 RoadSense AI uses the **Road Damage Dataset 2022 (RDD2022)** released through CRDDC2022.
-The original archive remains completely untouched at:
-`C:\Users\kamal\OneDrive\Desktop\RDD2022_released_through_CRDDC2022\RDD2022`
+Download the publisher archive and restore the recorded partitions using the [dataset guide](../data/rdd2022/README.md).
 
 ### Original Subset Breakdown (47,420 total image files)
 

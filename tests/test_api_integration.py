@@ -176,9 +176,7 @@ class TestBackendIntegration(unittest.TestCase):
         self.assertEqual(changed["total_detections"], 0)
 
     def test_full_detect_save_retrieve_delete_flow(self):
-        sample_img = next(
-            (PROJECT_ROOT / "dataset" / "roadsense_yolo" / "images" / "test").glob("*.jpg")
-        )
+        sample_img = PROJECT_ROOT / "data/rdd2022/examples/cracks.jpg"
         with sample_img.open("rb") as f:
             r_det = self.client.post(
                 "/api/detect",

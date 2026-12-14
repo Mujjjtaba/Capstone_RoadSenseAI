@@ -1,0 +1,4 @@
+cracks.jpg = China_Drone_China_Drone_000013.jpg
+Source and license: see ../README.md. Images are original RDD2022 photographs. Labels were converted to YOLO format.
+pothole.jpg = China_Drone_China_Drone_000237.jpg
+background.jpg = Czech_Czech_000009.jpg

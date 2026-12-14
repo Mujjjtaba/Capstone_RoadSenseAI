@@ -1,0 +1,326 @@
+Group ID,Split,Image,Country,Group Size,Splits In Group,Countries In Group,Cross Split
+1,val,China_Drone_China_Drone_002080.jpg,China_Drone,5,"test, train, val",China_Drone,True
+1,train,China_Drone_China_Drone_000057.jpg,China_Drone,5,"test, train, val",China_Drone,True
+1,val,China_Drone_China_Drone_001773.jpg,China_Drone,5,"test, train, val",China_Drone,True
+1,test,China_Drone_China_Drone_000062.jpg,China_Drone,5,"test, train, val",China_Drone,True
+1,train,China_Drone_China_Drone_002132.jpg,China_Drone,5,"test, train, val",China_Drone,True
+2,train,China_Drone_China_Drone_002297.jpg,China_Drone,6,"test, train",China_Drone,True
+2,train,China_Drone_China_Drone_001250.jpg,China_Drone,6,"test, train",China_Drone,True
+2,train,China_Drone_China_Drone_000032.jpg,China_Drone,6,"test, train",China_Drone,True
+2,train,China_Drone_China_Drone_001809.jpg,China_Drone,6,"test, train",China_Drone,True
+2,train,China_Drone_China_Drone_001271.jpg,China_Drone,6,"test, train",China_Drone,True
+2,test,China_Drone_China_Drone_000179.jpg,China_Drone,6,"test, train",China_Drone,True
+3,val,China_Drone_China_Drone_000645.jpg,China_Drone,5,"train, val",China_Drone,True
+3,train,China_Drone_China_Drone_000530.jpg,China_Drone,5,"train, val",China_Drone,True
+3,train,China_Drone_China_Drone_001766.jpg,China_Drone,5,"train, val",China_Drone,True
+3,train,China_Drone_China_Drone_000558.jpg,China_Drone,5,"train, val",China_Drone,True
+3,train,China_Drone_China_Drone_000040.jpg,China_Drone,5,"train, val",China_Drone,True
+4,train,China_Drone_China_Drone_000111.jpg,China_Drone,2,"train, val",China_Drone,True
+4,val,China_Drone_China_Drone_001311.jpg,China_Drone,2,"train, val",China_Drone,True
+5,val,China_Drone_China_Drone_000606.jpg,China_Drone,3,"test, train, val",China_Drone,True
+5,train,China_Drone_China_Drone_001512.jpg,China_Drone,3,"test, train, val",China_Drone,True
+5,test,China_Drone_China_Drone_001936.jpg,China_Drone,3,"test, train, val",China_Drone,True
+6,train,China_Drone_China_Drone_000175.jpg,China_Drone,3,"train, val",China_Drone,True
+6,val,China_Drone_China_Drone_000006.jpg,China_Drone,3,"train, val",China_Drone,True
+6,train,China_Drone_China_Drone_001886.jpg,China_Drone,3,"train, val",China_Drone,True
+7,val,India_India_005540.jpg,India,2,"train, val",India,True
+7,train,India_India_002693.jpg,India,2,"train, val",India,True
+8,train,China_MotorBike_China_MotorBike_001761.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+8,val,China_MotorBike_China_MotorBike_001150.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+9,train,China_Drone_China_Drone_001058.jpg,China_Drone,5,"test, train, val",China_Drone,True
+9,test,China_Drone_China_Drone_001129.jpg,China_Drone,5,"test, train, val",China_Drone,True
+9,val,China_Drone_China_Drone_000082.jpg,China_Drone,5,"test, train, val",China_Drone,True
+9,train,China_Drone_China_Drone_000317.jpg,China_Drone,5,"test, train, val",China_Drone,True
+9,test,China_Drone_China_Drone_001832.jpg,China_Drone,5,"test, train, val",China_Drone,True
+10,test,China_Drone_China_Drone_000844.jpg,China_Drone,3,"test, train",China_Drone,True
+10,train,China_Drone_China_Drone_001437.jpg,China_Drone,3,"test, train",China_Drone,True
+10,train,China_Drone_China_Drone_000324.jpg,China_Drone,3,"test, train",China_Drone,True
+11,val,China_Drone_China_Drone_000001.jpg,China_Drone,2,"train, val",China_Drone,True
+11,train,China_Drone_China_Drone_000358.jpg,China_Drone,2,"train, val",China_Drone,True
+12,train,China_MotorBike_China_MotorBike_000743.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+12,train,China_MotorBike_China_MotorBike_001855.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+12,test,China_MotorBike_China_MotorBike_001963.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+13,train,China_Drone_China_Drone_000540.jpg,China_Drone,2,"test, train",China_Drone,True
+13,test,China_Drone_China_Drone_000582.jpg,China_Drone,2,"test, train",China_Drone,True
+14,val,China_Drone_China_Drone_001100.jpg,China_Drone,2,"train, val",China_Drone,True
+14,train,China_Drone_China_Drone_002151.jpg,China_Drone,2,"train, val",China_Drone,True
+15,val,Norway_Norway_007509.jpg,Norway,2,"train, val",Norway,True
+15,train,Norway_Norway_005169.jpg,Norway,2,"train, val",Norway,True
+16,train,China_Drone_China_Drone_000945.jpg,China_Drone,2,"test, train",China_Drone,True
+16,test,China_Drone_China_Drone_001246.jpg,China_Drone,2,"test, train",China_Drone,True
+17,train,China_Drone_China_Drone_001035.jpg,China_Drone,3,"train, val",China_Drone,True
+17,train,China_Drone_China_Drone_002329.jpg,China_Drone,3,"train, val",China_Drone,True
+17,val,China_Drone_China_Drone_002233.jpg,China_Drone,3,"train, val",China_Drone,True
+18,val,China_Drone_China_Drone_000374.jpg,China_Drone,4,"train, val",China_Drone,True
+18,train,China_Drone_China_Drone_001057.jpg,China_Drone,4,"train, val",China_Drone,True
+18,train,China_Drone_China_Drone_001211.jpg,China_Drone,4,"train, val",China_Drone,True
+18,train,China_Drone_China_Drone_001650.jpg,China_Drone,4,"train, val",China_Drone,True
+19,train,China_Drone_China_Drone_001683.jpg,China_Drone,3,"train, val",China_Drone,True
+19,val,China_Drone_China_Drone_001244.jpg,China_Drone,3,"train, val",China_Drone,True
+19,train,China_Drone_China_Drone_001094.jpg,China_Drone,3,"train, val",China_Drone,True
+20,val,Czech_Czech_001783.jpg,Czech,2,"train, val",Czech,True
+20,train,Czech_Czech_000771.jpg,Czech,2,"train, val",Czech,True
+21,train,China_Drone_China_Drone_001912.jpg,China_Drone,3,"test, train",China_Drone,True
+21,test,China_Drone_China_Drone_000693.jpg,China_Drone,3,"test, train",China_Drone,True
+21,train,China_Drone_China_Drone_001381.jpg,China_Drone,3,"test, train",China_Drone,True
+22,val,Norway_Norway_002259.jpg,Norway,2,"train, val",Norway,True
+22,train,Norway_Norway_003531.jpg,Norway,2,"train, val",Norway,True
+23,train,Norway_Norway_003541.jpg,Norway,2,"train, val",Norway,True
+23,val,Norway_Norway_008155.jpg,Norway,2,"train, val",Norway,True
+24,test,China_MotorBike_China_MotorBike_000659.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+24,train,China_MotorBike_China_MotorBike_001258.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+24,train,China_MotorBike_China_MotorBike_000164.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+25,test,China_Drone_China_Drone_001721.jpg,China_Drone,5,"test, train, val",China_Drone,True
+25,train,China_Drone_China_Drone_001502.jpg,China_Drone,5,"test, train, val",China_Drone,True
+25,train,China_Drone_China_Drone_002294.jpg,China_Drone,5,"test, train, val",China_Drone,True
+25,train,China_Drone_China_Drone_001489.jpg,China_Drone,5,"test, train, val",China_Drone,True
+25,val,China_Drone_China_Drone_002267.jpg,China_Drone,5,"test, train, val",China_Drone,True
+26,test,Czech_Czech_001245.jpg,Czech,2,"test, train",Czech,True
+26,train,Czech_Czech_003037.jpg,Czech,2,"test, train",Czech,True
+27,val,China_MotorBike_China_MotorBike_001401.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+27,train,China_MotorBike_China_MotorBike_001332.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+28,train,China_MotorBike_China_MotorBike_001217.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+28,train,China_MotorBike_China_MotorBike_000010.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+28,val,China_MotorBike_China_MotorBike_001002.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+29,test,China_MotorBike_China_MotorBike_000320.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+29,train,China_MotorBike_China_MotorBike_000036.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+29,train,China_MotorBike_China_MotorBike_001949.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+29,train,China_MotorBike_China_MotorBike_000101.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+30,train,China_MotorBike_China_MotorBike_001758.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+30,val,China_MotorBike_China_MotorBike_000262.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+30,test,China_MotorBike_China_MotorBike_001648.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+31,test,China_MotorBike_China_MotorBike_000038.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+31,train,China_MotorBike_China_MotorBike_000059.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+32,test,China_MotorBike_China_MotorBike_001640.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+32,train,China_MotorBike_China_MotorBike_000715.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+33,test,China_MotorBike_China_MotorBike_000711.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+33,train,China_MotorBike_China_MotorBike_001677.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+34,val,China_MotorBike_China_MotorBike_001578.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+34,train,China_MotorBike_China_MotorBike_000150.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+35,train,China_MotorBike_China_MotorBike_000686.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+35,train,China_MotorBike_China_MotorBike_000247.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+35,test,China_MotorBike_China_MotorBike_001249.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+36,test,China_MotorBike_China_MotorBike_001946.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+36,val,China_MotorBike_China_MotorBike_001244.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+36,train,China_MotorBike_China_MotorBike_001613.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+37,val,China_MotorBike_China_MotorBike_000387.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+37,test,China_MotorBike_China_MotorBike_000880.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+37,train,China_MotorBike_China_MotorBike_000222.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+38,train,China_MotorBike_China_MotorBike_000975.jpg,China_MotorBike,4,"test, train, val",China_MotorBike,True
+38,test,China_MotorBike_China_MotorBike_001463.jpg,China_MotorBike,4,"test, train, val",China_MotorBike,True
+38,train,China_MotorBike_China_MotorBike_000857.jpg,China_MotorBike,4,"test, train, val",China_MotorBike,True
+38,val,China_MotorBike_China_MotorBike_000845.jpg,China_MotorBike,4,"test, train, val",China_MotorBike,True
+39,train,China_MotorBike_China_MotorBike_001955.jpg,China_MotorBike,5,"test, train",China_MotorBike,True
+39,train,China_MotorBike_China_MotorBike_001663.jpg,China_MotorBike,5,"test, train",China_MotorBike,True
+39,train,China_MotorBike_China_MotorBike_000250.jpg,China_MotorBike,5,"test, train",China_MotorBike,True
+39,test,China_MotorBike_China_MotorBike_001725.jpg,China_MotorBike,5,"test, train",China_MotorBike,True
+39,test,China_MotorBike_China_MotorBike_000317.jpg,China_MotorBike,5,"test, train",China_MotorBike,True
+40,test,China_MotorBike_China_MotorBike_001929.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+40,train,China_MotorBike_China_MotorBike_000299.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+41,train,China_MotorBike_China_MotorBike_000416.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+41,test,China_MotorBike_China_MotorBike_001109.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+42,train,China_MotorBike_China_MotorBike_001620.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+42,train,China_MotorBike_China_MotorBike_000378.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+42,val,China_MotorBike_China_MotorBike_001252.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+42,train,China_MotorBike_China_MotorBike_001323.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+43,train,China_MotorBike_China_MotorBike_000381.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+43,test,China_MotorBike_China_MotorBike_000663.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+44,val,China_MotorBike_China_MotorBike_000825.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+44,train,China_MotorBike_China_MotorBike_000423.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+45,val,China_MotorBike_China_MotorBike_001741.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+45,train,China_MotorBike_China_MotorBike_000433.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+45,train,China_MotorBike_China_MotorBike_001361.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+45,val,China_MotorBike_China_MotorBike_000181.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+46,train,China_MotorBike_China_MotorBike_001485.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+46,test,China_MotorBike_China_MotorBike_001382.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+47,val,China_MotorBike_China_MotorBike_001017.jpg,China_MotorBike,5,"train, val",China_MotorBike,True
+47,train,China_MotorBike_China_MotorBike_001782.jpg,China_MotorBike,5,"train, val",China_MotorBike,True
+47,train,China_MotorBike_China_MotorBike_000460.jpg,China_MotorBike,5,"train, val",China_MotorBike,True
+47,val,China_MotorBike_China_MotorBike_000083.jpg,China_MotorBike,5,"train, val",China_MotorBike,True
+47,train,China_MotorBike_China_MotorBike_001501.jpg,China_MotorBike,5,"train, val",China_MotorBike,True
+48,train,China_MotorBike_China_MotorBike_001053.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+48,train,China_MotorBike_China_MotorBike_000463.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+48,val,China_MotorBike_China_MotorBike_000103.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+49,train,China_MotorBike_China_MotorBike_000496.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+49,val,China_MotorBike_China_MotorBike_001518.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+50,train,China_MotorBike_China_MotorBike_000515.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+50,val,China_MotorBike_China_MotorBike_000589.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+51,train,China_MotorBike_China_MotorBike_000538.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+51,val,China_MotorBike_China_MotorBike_001480.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+52,val,China_MotorBike_China_MotorBike_001589.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+52,train,China_MotorBike_China_MotorBike_000550.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+53,train,China_MotorBike_China_MotorBike_000564.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+53,test,China_MotorBike_China_MotorBike_000814.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+54,val,China_MotorBike_China_MotorBike_000439.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+54,train,China_MotorBike_China_MotorBike_000568.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+55,val,China_MotorBike_China_MotorBike_000331.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+55,train,China_MotorBike_China_MotorBike_000577.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+56,val,China_MotorBike_China_MotorBike_000774.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+56,train,China_MotorBike_China_MotorBike_000694.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+56,train,China_MotorBike_China_MotorBike_001410.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+56,train,China_MotorBike_China_MotorBike_000588.jpg,China_MotorBike,4,"train, val",China_MotorBike,True
+57,train,Japan_Japan_002821.jpg,Japan,2,"test, train",Japan,True
+57,test,Japan_Japan_002912.jpg,Japan,2,"test, train",Japan,True
+58,test,China_MotorBike_China_MotorBike_000341.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+58,train,China_MotorBike_China_MotorBike_001748.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+59,train,China_MotorBike_China_MotorBike_001694.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+59,test,China_MotorBike_China_MotorBike_001968.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+59,train,China_MotorBike_China_MotorBike_000679.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+59,train,China_MotorBike_China_MotorBike_001270.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+60,train,China_MotorBike_China_MotorBike_000720.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+60,val,China_MotorBike_China_MotorBike_000972.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+61,train,China_MotorBike_China_MotorBike_001524.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+61,test,China_MotorBike_China_MotorBike_000158.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+61,train,China_MotorBike_China_MotorBike_000734.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+61,train,China_MotorBike_China_MotorBike_001379.jpg,China_MotorBike,4,"test, train",China_MotorBike,True
+62,train,China_MotorBike_China_MotorBike_000947.jpg,China_MotorBike,5,"test, train, val",China_MotorBike,True
+62,train,China_MotorBike_China_MotorBike_000738.jpg,China_MotorBike,5,"test, train, val",China_MotorBike,True
+62,test,China_MotorBike_China_MotorBike_000846.jpg,China_MotorBike,5,"test, train, val",China_MotorBike,True
+62,val,China_MotorBike_China_MotorBike_000429.jpg,China_MotorBike,5,"test, train, val",China_MotorBike,True
+62,train,China_MotorBike_China_MotorBike_000806.jpg,China_MotorBike,5,"test, train, val",China_MotorBike,True
+63,train,China_MotorBike_China_MotorBike_000740.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+63,test,China_MotorBike_China_MotorBike_001049.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+64,test,Norway_Norway_001255.jpg,Norway,2,"test, train",Norway,True
+64,train,Norway_Norway_005467.jpg,Norway,2,"test, train",Norway,True
+65,test,Norway_Norway_004174.jpg,Norway,3,"test, train, val",Norway,True
+65,val,Norway_Norway_002871.jpg,Norway,3,"test, train, val",Norway,True
+65,train,Norway_Norway_006837.jpg,Norway,3,"test, train, val",Norway,True
+66,test,Norway_Norway_007655.jpg,Norway,2,"test, val",Norway,True
+66,val,Norway_Norway_007191.jpg,Norway,2,"test, val",Norway,True
+67,train,Japan_Japan_010483.jpg,Japan,3,"test, train",Japan,True
+67,train,Japan_Japan_005617.jpg,Japan,3,"test, train",Japan,True
+67,test,Japan_Japan_010274.jpg,Japan,3,"test, train",Japan,True
+68,train,China_MotorBike_China_MotorBike_001660.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+68,train,China_MotorBike_China_MotorBike_000817.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+68,test,China_MotorBike_China_MotorBike_000666.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+69,val,China_MotorBike_China_MotorBike_000997.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+69,train,China_MotorBike_China_MotorBike_000818.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+70,train,China_MotorBike_China_MotorBike_000865.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+70,test,China_MotorBike_China_MotorBike_001754.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+71,train,China_MotorBike_China_MotorBike_001035.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+71,test,China_MotorBike_China_MotorBike_001880.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+72,test,China_MotorBike_China_MotorBike_000374.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+72,test,China_MotorBike_China_MotorBike_001228.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+72,train,China_MotorBike_China_MotorBike_001004.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+73,train,China_MotorBike_China_MotorBike_001143.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+73,val,China_MotorBike_China_MotorBike_000735.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+74,train,China_MotorBike_China_MotorBike_001290.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+74,test,China_MotorBike_China_MotorBike_001776.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+75,train,China_MotorBike_China_MotorBike_001188.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+75,test,China_MotorBike_China_MotorBike_000955.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+76,train,China_MotorBike_China_MotorBike_001328.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+76,val,China_MotorBike_China_MotorBike_001483.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+77,train,China_MotorBike_China_MotorBike_001730.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+77,train,China_MotorBike_China_MotorBike_001364.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+77,val,China_MotorBike_China_MotorBike_000074.jpg,China_MotorBike,3,"train, val",China_MotorBike,True
+78,train,China_MotorBike_China_MotorBike_001430.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+78,train,China_MotorBike_China_MotorBike_001727.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+78,test,China_MotorBike_China_MotorBike_001490.jpg,China_MotorBike,3,"test, train",China_MotorBike,True
+79,train,China_MotorBike_China_MotorBike_001616.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+79,val,China_MotorBike_China_MotorBike_001170.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+80,train,China_MotorBike_China_MotorBike_001691.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+80,val,China_MotorBike_China_MotorBike_000993.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+81,train,China_MotorBike_China_MotorBike_001732.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+81,val,China_MotorBike_China_MotorBike_001651.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+82,val,China_MotorBike_China_MotorBike_000192.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+82,train,China_MotorBike_China_MotorBike_001775.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+82,test,China_MotorBike_China_MotorBike_000787.jpg,China_MotorBike,3,"test, train, val",China_MotorBike,True
+83,train,Czech_Czech_003111.jpg,Czech,2,"train, val",Czech,True
+83,val,Czech_Czech_001283.jpg,Czech,2,"train, val",Czech,True
+84,train,China_MotorBike_China_MotorBike_001813.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+84,val,China_MotorBike_China_MotorBike_000677.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+85,train,China_MotorBike_China_MotorBike_001817.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+85,test,China_MotorBike_China_MotorBike_001935.jpg,China_MotorBike,2,"test, train",China_MotorBike,True
+86,train,China_MotorBike_China_MotorBike_001863.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+86,val,China_MotorBike_China_MotorBike_000438.jpg,China_MotorBike,2,"train, val",China_MotorBike,True
+87,test,China_MotorBike_China_MotorBike_000440.jpg,China_MotorBike,2,"test, val",China_MotorBike,True
+87,val,China_MotorBike_China_MotorBike_001021.jpg,China_MotorBike,2,"test, val",China_MotorBike,True
+88,train,India_India_001689.jpg,India,3,"test, train",India,True
+88,test,India_India_009544.jpg,India,3,"test, train",India,True
+88,test,India_India_007518.jpg,India,3,"test, train",India,True
+89,train,India_India_000768.jpg,India,2,"train, val",India,True
+89,val,India_India_001534.jpg,India,2,"train, val",India,True
+90,train,Japan_Japan_012495.jpg,Japan,3,"train, val",Japan,True
+90,train,Japan_Japan_007409.jpg,Japan,3,"train, val",Japan,True
+90,val,Japan_Japan_001656.jpg,Japan,3,"train, val",Japan,True
+91,test,India_India_003400.jpg,India,2,"test, train",India,True
+91,train,India_India_001914.jpg,India,2,"test, train",India,True
+92,train,Norway_Norway_001717.jpg,Norway,4,"test, train",Norway,True
+92,test,Norway_Norway_003536.jpg,Norway,4,"test, train",Norway,True
+92,train,Norway_Norway_004399.jpg,Norway,4,"test, train",Norway,True
+92,train,Norway_Norway_004274.jpg,Norway,4,"test, train",Norway,True
+93,val,India_India_007121.jpg,India,2,"train, val",India,True
+93,train,India_India_005806.jpg,India,2,"train, val",India,True
+94,train,Czech_Czech_001687.jpg,Czech,2,"test, train",Czech,True
+94,test,Czech_Czech_000230.jpg,Czech,2,"test, train",Czech,True
+95,val,Czech_Czech_000446.jpg,Czech,2,"train, val",Czech,True
+95,train,Czech_Czech_003510.jpg,Czech,2,"train, val",Czech,True
+96,test,Norway_Norway_005254.jpg,Norway,2,"test, train",Norway,True
+96,train,Norway_Norway_006999.jpg,Norway,2,"test, train",Norway,True
+97,val,Czech_Czech_002517.jpg,Czech,2,"train, val",Czech,True
+97,train,Czech_Czech_002218.jpg,Czech,2,"train, val",Czech,True
+98,train,Japan_Japan_006545.jpg,Japan,2,"test, train",Japan,True
+98,test,Japan_Japan_001853.jpg,Japan,2,"test, train",Japan,True
+99,test,Czech_Czech_000364.jpg,Czech,2,"test, train",Czech,True
+99,train,Czech_Czech_002353.jpg,Czech,2,"test, train",Czech,True
+100,val,Czech_Czech_003423.jpg,Czech,2,"train, val",Czech,True
+100,train,Czech_Czech_001478.jpg,Czech,2,"train, val",Czech,True
+101,train,India_India_006986.jpg,India,2,"test, train",India,True
+101,test,India_India_004991.jpg,India,2,"test, train",India,True
+102,train,Norway_Norway_000154.jpg,Norway,2,"test, train",Norway,True
+102,test,Norway_Norway_000770.jpg,Norway,2,"test, train",Norway,True
+103,train,Czech_Czech_001992.jpg,Czech,2,"train, val",Czech,True
+103,val,Czech_Czech_000259.jpg,Czech,2,"train, val",Czech,True
+104,val,India_India_008435.jpg,India,2,"train, val",India,True
+104,train,India_India_003288.jpg,India,2,"train, val",India,True
+105,val,Japan_Japan_003745.jpg,Japan,3,"train, val",Japan,True
+105,train,Japan_Japan_009882.jpg,Japan,3,"train, val",Japan,True
+105,train,Japan_Japan_005197.jpg,Japan,3,"train, val",Japan,True
+106,train,Norway_Norway_006612.jpg,Norway,2,"test, train",Norway,True
+106,test,Norway_Norway_001977.jpg,Norway,2,"test, train",Norway,True
+107,val,Japan_Japan_009521.jpg,Japan,2,"train, val",Japan,True
+107,train,Japan_Japan_008149.jpg,Japan,2,"train, val",Japan,True
+108,test,Japan_Japan_006364.jpg,Japan,2,"test, train",Japan,True
+108,train,Japan_Japan_006241.jpg,Japan,2,"test, train",Japan,True
+109,test,United_States_United_States_001963.jpg,United_States,2,"test, train",United_States,True
+109,train,United_States_United_States_001565.jpg,United_States,2,"test, train",United_States,True
+110,test,India_India_000168.jpg,India,2,"test, train",India,True
+110,train,India_India_004370.jpg,India,2,"test, train",India,True
+111,train,India_India_003434.jpg,India,2,"train, val",India,True
+111,val,India_India_006507.jpg,India,2,"train, val",India,True
+112,train,Norway_Norway_000803.jpg,Norway,2,"train, val",Norway,True
+112,val,Norway_Norway_007170.jpg,Norway,2,"train, val",Norway,True
+113,train,Norway_Norway_001578.jpg,Norway,2,"test, train",Norway,True
+113,test,Norway_Norway_006512.jpg,Norway,2,"test, train",Norway,True
+114,test,Norway_Norway_001896.jpg,Norway,2,"test, train",Norway,True
+114,train,Norway_Norway_005268.jpg,Norway,2,"test, train",Norway,True
+115,test,Norway_Norway_006157.jpg,Norway,2,"test, val",Norway,True
+115,val,Norway_Norway_004936.jpg,Norway,2,"test, val",Norway,True
+116,test,Japan_Japan_006705.jpg,Japan,2,"test, train",Japan,True
+116,train,Japan_Japan_004617.jpg,Japan,2,"test, train",Japan,True
+117,test,Japan_Japan_001857.jpg,Japan,2,"test, train",Japan,True
+117,train,Japan_Japan_009513.jpg,Japan,2,"test, train",Japan,True
+118,train,Norway_Norway_007446.jpg,Norway,2,"test, train",Norway,True
+118,test,Norway_Norway_007531.jpg,Norway,2,"test, train",Norway,True
+119,train,Norway_Norway_000265.jpg,Norway,2,"train, val",Norway,True
+119,val,Norway_Norway_004235.jpg,Norway,2,"train, val",Norway,True
+120,train,Norway_Norway_001917.jpg,Norway,2,"train, val",Norway,True
+120,val,Norway_Norway_002209.jpg,Norway,2,"train, val",Norway,True
+121,train,Norway_Norway_000637.jpg,Norway,2,"train, val",Norway,True
+121,val,Norway_Norway_001748.jpg,Norway,2,"train, val",Norway,True
+122,train,Norway_Norway_001032.jpg,Norway,2,"test, train",Norway,True
+122,test,Norway_Norway_008123.jpg,Norway,2,"test, train",Norway,True
+123,train,Norway_Norway_001641.jpg,Norway,2,"test, train",Norway,True
+123,test,Norway_Norway_004977.jpg,Norway,2,"test, train",Norway,True
+124,val,Norway_Norway_004785.jpg,Norway,2,"train, val",Norway,True
+124,train,Norway_Norway_004395.jpg,Norway,2,"train, val",Norway,True
+125,train,Norway_Norway_007154.jpg,Norway,2,"test, train",Norway,True
+125,test,Norway_Norway_002132.jpg,Norway,2,"test, train",Norway,True
+126,val,United_States_United_States_004033.jpg,United_States,2,"train, val",United_States,True
+126,train,United_States_United_States_004376.jpg,United_States,2,"train, val",United_States,True
+127,val,United_States_United_States_001076.jpg,United_States,2,"train, val",United_States,True
+127,train,United_States_United_States_004789.jpg,United_States,2,"train, val",United_States,True
+128,val,China_MotorBike_China_MotorBike_000643.jpg,China_MotorBike,2,"test, val",China_MotorBike,True
+128,test,China_MotorBike_China_MotorBike_001060.jpg,China_MotorBike,2,"test, val",China_MotorBike,True
+129,val,Japan_Japan_006439.jpg,Japan,2,"test, val",Japan,True
+129,test,Japan_Japan_002133.jpg,Japan,2,"test, val",Japan,True

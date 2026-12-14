@@ -9,6 +9,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 class TestPreparedDatasets(unittest.TestCase):
     DATASETS = ["roadsense_yolo", "roadsense_yolo_grouped"]
 
+    @classmethod
+    def setUpClass(cls):
+        if all(not (PROJECT_ROOT / "dataset" / name).exists() for name in cls.DATASETS):
+            raise unittest.SkipTest("Restore both optional RDD partitions to run filesystem integrity checks.")
+
     def test_datasets_and_splits_exist(self):
         for ds in self.DATASETS:
             ds_root = PROJECT_ROOT / "dataset" / ds

@@ -25,9 +25,7 @@ class TestRoadDamageInference(unittest.TestCase):
         self.weights = find_trained_weights()
         if self.weights is None:
             self.skipTest("No trained checkpoint available yet.")
-        self.sample_img_path = next(
-            (PROJECT_ROOT / "dataset" / "roadsense_yolo" / "images" / "test").glob("*.jpg")
-        )
+        self.sample_img_path = PROJECT_ROOT / "data/rdd2022/examples/cracks.jpg"
         self.image_bgr = cv2.imread(str(self.sample_img_path))
         self.assertIsNotNone(self.image_bgr)
 
@@ -46,7 +44,7 @@ class TestRoadDamageInference(unittest.TestCase):
         detector = RoadDamageDetector(self.weights, device="0", model_version="test-gpu")
         payload, annotated = detector.predict_image(self.image_bgr, conf_threshold=0.25)
         self.assertEqual(annotated.shape, self.image_bgr.shape)
-        self.assertIn("RTX", detector.active_device_name)
+        self.assertEqual(detector.active_device_name, torch.cuda.get_device_name(0))
 
 
 if __name__ == "__main__":
